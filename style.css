@@ -1,0 +1,143 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.game-container {
+  padding: 20px;
+  width: 90%;
+  max-width: 650px;
+  text-align: center;
+}
+
+/* --- Instructions Box Styling --- */
+.instructions {
+  background-color: #fef9e7;
+  border: 4px dashed #27ae60;
+  padding: 10px;
+  margin-bottom: 30px;
+  position: relative;
+  border-radius: 2px;
+}
+
+.instructions-content {
+  padding: 5px 15px;
+  position: relative;
+}
+
+.instructions h2 {
+  margin: 0 0 10px 0;
+  font-size: 1.2em;
+}
+
+.instructions ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.instructions li {
+  margin-bottom: 5px;
+}
+
+.yellow-text {
+  color: #f1c40f;
+  font-weight: bold;
+}
+.red-text {
+  color: #e74c3c;
+  font-weight: bold;
+}
+.green-text {
+  color: #2ecc71;
+  font-weight: bold;
+}
+
+/* --- Game Area Styling --- */
+.slider-container {
+  margin-bottom: 25px;
+}
+
+.slider {
+  appearance: none;
+  width: 85%;
+  height: 6px;
+  background: #e0e0e0;
+  outline: none;
+  border-radius: 3px;
+}
+
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #c0c0c0;
+  cursor: pointer;
+  border-radius: 50%;
+  border: 1px solid #a0a0a0;
+}
+
+.numbers-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.number-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #000;
+  background-color: #87ceeb;
+  transition: background-color 0.3s ease;
+}
+
+/* Color state classes */
+.number-circle.too-low {
+  background-color: #ffd700;
+}
+.number-circle.too-high {
+  background-color: #dc143c;
+}
+.number-circle.correct {
+  background-color: #32cd32;
+}
+
+/* --- Status and Buttons --- */
+.status {
+  margin-top: 20px;
+  font-size: 1.3em;
+}
+
+#message {
+  font-weight: bold;
+  min-height: 25px;
+  margin-top: 10px;
+}
+
+#resetButton {
+  padding: 10px 20px;
+  font-size: 1em;
+  color: #000;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.hidden {
+  display: none;
+}

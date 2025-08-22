@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <div class="instructions">
+        <div class="instructions-content">
+          <h2>Instructions of the Game:</h2>
+          <ul>
+            <li>Guess the Name by moving the slider</li>
+            <li>
+              Color changes to <span class="yellow-text">Yellow</span> if the
+              guessed number is smaller
+            </li>
+            <li>
+              Color changes to <span class="red-text">Red</span> if the guessed
+              number is greater
+            </li>
+            <li>
+              Color changes to <span class="green-text">Green</span> if the
+              guessed number is correct
+            </li>
+            <li>Maximum Attempts allowed is 6</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="game-area">
+        <div class="slider-container">
+          <input
+            type="range"
+            min="1"
+            max="10"
+            value="5"
+            class="slider"
+            id="guessSlider"
+          />
+        </div>
+
+        <div class="numbers-container" id="numbersContainer"></div>
+      </div>
+
+      <div class="status">
+        <p>Attempt No. <span id="attemptCount">0</span></p>
+        <p id="message"></p>
+      </div>
+
+      <button id="resetButton" class="hidden">Play Again</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
